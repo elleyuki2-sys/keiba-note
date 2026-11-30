@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T18:18:37+09:00",
+  "updatedAt": "2026-11-30T20:18:59+09:00",
   "source": "JRA official daily program (direct + Jina server-side fallback)",
   "races": [
     {
@@ -10916,8 +10916,8 @@
       "date": "2026-12-13",
       "course": "阪神",
       "race": 11,
-      "raceName": "**第78回 農林水産省賞典 阪神ジュベナイルフィリーズ（GⅠ）** 2歳オープン",
-      "raceCondition": "**第78回 農林水産省賞典 阪神ジュベナイルフィリーズ（GⅠ）** 2歳オープン 1,600（芝・外）（牝）",
+      "raceName": "[**第78回 農林水産省賞典 阪神ジュベナイルフィリーズ（GⅠ）**](https://www.jra.go.jp/keiba/g1/hjf.html) 2歳オープン",
+      "raceCondition": "[**第78回 農林水産省賞典 阪神ジュベナイルフィリーズ（GⅠ）**](https://www.jra.go.jp/keiba/g1/hjf.html) 2歳オープン 1,600（芝・外）（牝）",
       "distance": "1600m",
       "surface": "芝・外",
       "startTime": "15:40",
