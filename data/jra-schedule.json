@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T04:04:49+09:00",
+  "updatedAt": "2026-11-30T18:18:37+09:00",
   "source": "JRA official daily program (direct + Jina server-side fallback)",
   "races": [
     {
@@ -9476,8 +9476,8 @@
       "date": "2026-12-05",
       "course": "中山",
       "race": 11,
-      "raceName": "**第60回 スポーツニッポン賞 ステイヤーズステークス（GⅡ）** 3歳以上オープン",
-      "raceCondition": "**第60回 スポーツニッポン賞 ステイヤーズステークス（GⅡ）** 3歳以上オープン 3,600（芝）（内2周）別定",
+      "raceName": "[**第60回 スポーツニッポン賞 ステイヤーズステークス（GⅡ）**](https://www.jra.go.jp/keiba/race/109.html) 3歳以上オープン",
+      "raceCondition": "[**第60回 スポーツニッポン賞 ステイヤーズステークス（GⅡ）**](https://www.jra.go.jp/keiba/race/109.html) 3歳以上オープン 3,600（芝）（内2周）別定",
       "distance": "3600m",
       "surface": "芝",
       "startTime": "15:45",
@@ -9620,8 +9620,8 @@
       "date": "2026-12-05",
       "course": "阪神",
       "race": 11,
-      "raceName": "**第79回 農林水産省賞典 鳴尾記念（GⅢ）** 3歳以上オープン",
-      "raceCondition": "**第79回 農林水産省賞典 鳴尾記念（GⅢ）** 3歳以上オープン 1,800（芝・外）別定",
+      "raceName": "[**第79回 農林水産省賞典 鳴尾記念（GⅢ）**](https://www.jra.go.jp/keiba/race/110.html) 3歳以上オープン",
+      "raceCondition": "[**第79回 農林水産省賞典 鳴尾記念（GⅢ）**](https://www.jra.go.jp/keiba/race/110.html) 3歳以上オープン 1,800（芝・外）別定",
       "distance": "1800m",
       "surface": "芝・外",
       "startTime": "15:30",
