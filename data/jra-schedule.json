@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T22:56:48+09:00",
+  "updatedAt": "2026-12-20T16:46:58+09:00",
   "source": "JRA official daily program (direct + Jina server-side fallback)",
   "races": [
     {
@@ -12068,8 +12068,8 @@
       "date": "2026-12-26",
       "course": "阪神",
       "race": 11,
-      "raceName": "**第21回 阪神カップ（GⅡ）** 3歳以上オープン",
-      "raceCondition": "**第21回 阪神カップ（GⅡ）** 3歳以上オープン 1,400（芝）定量",
+      "raceName": "[**第21回 阪神カップ（GⅡ）**](https://www.jra.go.jp/keiba/race/114.html) 3歳以上オープン",
+      "raceCondition": "[**第21回 阪神カップ（GⅡ）**](https://www.jra.go.jp/keiba/race/114.html) 3歳以上オープン 1,400（芝）定量",
       "distance": "1400m",
       "surface": "芝",
       "startTime": "15:20",
